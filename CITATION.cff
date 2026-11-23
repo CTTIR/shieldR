@@ -4,7 +4,7 @@ type: software
 title: 'shieldR: Logistics Chain Simulation under Dynamic Challenges'
 authors:
 - family-names: 'Heller'
-  given-names: 'Raban'
+  given-names: 'R.'
   affiliation: Ulm University
 version: 0.7.0
 doi: 10.5281/zenodo.24426388
